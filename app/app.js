@@ -1,5 +1,5 @@
 var app = angular.module('angularTable', ['angularUtils.directives.dirPagination']);
-
+//test
 app.controller('listdata',function($http){
 	var vm = this;
 	vm.users = []; //declare an empty array
